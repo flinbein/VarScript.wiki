@@ -31,8 +31,9 @@ Global variables available in all scripts, even in the different workspace envir
 To set the value of a variable, you must set a property of the *global* object
 ```groovy
 global.perfectLocation = world[100,80,200]
+// now perfectLocation awailable for all players and all scripts
 me >> perfectLocation // teleport you to location world:100:80:200
-me >> global.perfectLocation // display this location
+me >> global.perfectLocation // similar
 ```
 Workspace variables has a higher priority. Example:
 ```groovy
