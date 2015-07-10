@@ -153,11 +153,11 @@ commandTest2 = workspace.command(
     description: "Second test command", // optional
     usage: "Usage: /test2 ...args", // optional
     aliases: ["t2"], // optional
-    handler: /* required */ { CommandSender sender, List<String> arguments, String command ->
+    handler: { CommandSender sender, List<String> arguments, String command ->
         if (!arguments) return false;
         sender.sendMessage "This is a 2nd test command. Arguments: $arguments"
         return true;
-    } 
+    }  /* required */
 )
 ```
 Remove created commands:
