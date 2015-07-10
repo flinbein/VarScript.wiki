@@ -68,7 +68,7 @@ This parameters is optional.
 workspace.listen (EventPriority.LOWEST, true) { PlayerInteractEvent event ->
    // - listener code here -
 }
-workspace.listen (PlayerInteractEvent, EventPriority.LOWEST, true) { event ->
+workspace.listen (PlayerInteractEvent, EventPriority.LOWEST, true){ event->
    // - listener code here -
 }
 ```
@@ -79,6 +79,10 @@ blockListener.stop() // true on success
 and check listener state:
 ```groovy
 blockListener.stopped // true if listener is stopped
+```
+you can omit the workspace parameter. Listener will be registered in current workspace
+```groovy
+listener = listen (PlayerChatEvent) { /* ... */ }
 ```
 ## Register timers
 Workspace can schedule a tasks better than BukkitScheduler. In fact, it just adds syntactic sugar.
@@ -143,7 +147,7 @@ hook.stop() // stop it
 Workspace can dynamically register command executors
 ```groovy
 // set name, description, usage and aliases
-commandTest = workspace.command("Test","1st test command","Usage: /test",[]) {
+commandTest = workspace.command("Test","1st test","Usage: /test",[]) {
     CommandSender sender, List<String> args ->
     sender.sendMessage "This is a 1st test command. Enjoy! Arguments: $args"
     return true
