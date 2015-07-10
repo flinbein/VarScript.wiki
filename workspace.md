@@ -12,3 +12,15 @@ You can change your workspace by command `/workspace set <name>`. Example:
 `/workspace set ws1` _- switch back to ws1_  
 `/> println a` _- prints 1_  
 If two players want to use shared variables, they want to switch to the same workspace.
+
+All registered triggers (timers and events) are stored in workspace. When workspace is stopped, removed or reloaded, all triggers will also be stopped  
+`/> interval(20) {println "spam!"}` _- start interval_  
+`/workspace stop` _- stop workspace and all intervals_  
+
+When workspace are created:
+* on server startup, if exists autorun file associated with its name.
+* when you using command `/>` at first time.
+* when calling `global.getOrCreateWorkspace(...)`.
+* by command `/workspace create <name>` or `/workspace reload <name>`.
+
+When workspace are created, it tries to find file plugins/VarScript/autorun/\<name\>.groovy. If file exists, it will be executed first.
