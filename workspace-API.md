@@ -25,7 +25,22 @@ workspace.getBindings().getVariables().remove("foo")
 workspace.removeProperty("foo") // since v1.1.2
 ```
 ## Manage workspaces
-<TODO>
+Get all working workspaces:
+```groovy
+global.getWorkspaces() // returns Workspace[]
+```
+Get workspace by name:
+```groovy
+global.getWorkspace("CityTeleporter") // returns Workspace or null
+```
+Create a new workspace:
+```groovy
+global.getOrCreateWorkspace("CityTeleporter") // returns Workspace
+```
+Remove workspace:
+```groovy
+workspace.removeWorkspace()
+```
 ## Global variables
 Global variables available in all scripts, even in the different workspace environment.
 To set the value of a variable, you must set a property of the *global* object
