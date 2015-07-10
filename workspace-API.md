@@ -1,6 +1,4 @@
 # Workspace API
-## Manage workspaces
-
 ## Workspace variables 
 Workspace contains variables that you use in current script session.
 These variables are stored as long as workspace exists.
@@ -26,6 +24,8 @@ Remove variable:
 workspace.getBindings().getVariables().remove("foo")
 workspace.removeProperty("foo") // since v1.1.2
 ```
+## Manage workspaces
+<TODO>
 ## Global variables
 Global variables available in all scripts, even in the different workspace environment.
 To set the value of a variable, you must set a property of the *global* object
