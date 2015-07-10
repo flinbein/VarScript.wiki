@@ -41,23 +41,6 @@ println t // in workspace
 println workspace.t // in workspace
 println global.t // in global
 ```
-## Manage workspaces
-Get all working workspaces:
-```groovy
-global.getWorkspaces() // returns Workspace[]
-```
-Get workspace by name:
-```groovy
-global.getWorkspace("CityTeleporter") // returns Workspace or null
-```
-Create a new workspace:
-```groovy
-global.getOrCreateWorkspace("CityTeleporter") // returns Workspace
-```
-Remove workspace:
-```groovy
-workspace.removeWorkspace()
-```
 ## Register events
 Bukkit event registration system is not suitable for scripting.
 Workspace API allows you to register listeners anywhere and easy:
@@ -194,3 +177,20 @@ generator.stop()
 ```
 generator stops automatically when workspace is stopped.
 You can create a generators chain of any length.
+## Manage workspaces
+Get all working workspaces:
+```groovy
+global.getWorkspaces() // returns Workspace[]
+```
+Get workspace by name:
+```groovy
+global.getWorkspace("CityTeleporter") // returns Workspace or null
+```
+Create a new workspace:
+```groovy
+global.getOrCreateWorkspace("CityTeleporter") // returns Workspace
+```
+Remove workspace:
+```groovy
+workspace.removeWorkspace()
+```
