@@ -65,7 +65,7 @@ def blockListener = workspace.listen( this.&onBlockBreak )
 You can register events with parameters priority:EventPriority and ignoreCancelled:boolean.
 This parameters is optional.
 ```groovy
-workspace.listen (EventPriority.LOWEST, true) { PlayerInteractEvent event ->
+workspace.listen (EventPriority.LOWEST, true) { PlayerInteractEvent event->
    // - listener code here -
 }
 workspace.listen (PlayerInteractEvent, EventPriority.LOWEST, true){ event->
