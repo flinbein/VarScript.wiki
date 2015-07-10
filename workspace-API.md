@@ -24,23 +24,6 @@ Remove variable:
 workspace.getBindings().getVariables().remove("foo")
 workspace.removeProperty("foo") // since v1.1.2
 ```
-## Manage workspaces
-Get all working workspaces:
-```groovy
-global.getWorkspaces() // returns Workspace[]
-```
-Get workspace by name:
-```groovy
-global.getWorkspace("CityTeleporter") // returns Workspace or null
-```
-Create a new workspace:
-```groovy
-global.getOrCreateWorkspace("CityTeleporter") // returns Workspace
-```
-Remove workspace:
-```groovy
-workspace.removeWorkspace()
-```
 ## Global variables
 Global variables available in all scripts, even in the different workspace environment.
 To set the value of a variable, you must set a property of the *global* object
@@ -57,6 +40,23 @@ global.t = "In global"
 println t // in workspace
 println workspace.t // in workspace
 println global.t // in global
+```
+## Manage workspaces
+Get all working workspaces:
+```groovy
+global.getWorkspaces() // returns Workspace[]
+```
+Get workspace by name:
+```groovy
+global.getWorkspace("CityTeleporter") // returns Workspace or null
+```
+Create a new workspace:
+```groovy
+global.getOrCreateWorkspace("CityTeleporter") // returns Workspace
+```
+Remove workspace:
+```groovy
+workspace.removeWorkspace()
 ```
 ## Register events
 Bukkit event registration system is not suitable for scripting.
