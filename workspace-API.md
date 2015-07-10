@@ -116,9 +116,9 @@ def interval = workspace.interval(100) { int i ->
     // each loop iteration i nincreaced by 1. Starting value is 0.
 }
 ```
-Or someone interesting:
+Or someone interesting: pass this interval into closure
 ```groovy
-workspace.interval(100) { int i, def interval -> // pass this interval into closure
+workspace.interval(100) { int i, def interval ->
     // do sonething with i
     if (i >= 5) interval.stop()
 }
@@ -143,9 +143,9 @@ hook.stop() // stop it
 Workspace can dynamically register command executors
 ```groovy
 // set name, description, usage and aliases
-commandTest = workspace.command("Test","First test command","Usage: /test",[]) {
-    CommandSender sender, List<String> arguments ->
-    sender.sendMessage "This is a 1st test command. Enjoy! Arguments: $arguments"
+commandTest = workspace.command("Test","1st test command","Usage: /test",[]) {
+    CommandSender sender, List<String> args ->
+    sender.sendMessage "This is a 1st test command. Enjoy! Arguments: $args"
     return true
 }
 commandTest2 = workspace.command(
@@ -153,9 +153,9 @@ commandTest2 = workspace.command(
     description: "Second test command", // optional
     usage: "Usage: /test2 ...args", // optional
     aliases: ["t2"], // optional
-    handler: { CommandSender sender, List<String> arguments, String command ->
+    handler: { CommandSender sender, List<String> args, String command ->
         if (!arguments) return false;
-        sender.sendMessage "This is a 2nd test command. Arguments: $arguments"
+        sender.sendMessage "2nd test command. Arguments: $args"
         return true;
     }  /* required */
 )
