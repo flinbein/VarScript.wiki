@@ -1,4 +1,47 @@
 # Workspace API
+## Manage workspaces
+
+## Workspace variables 
+Workspace contains variables that you use in current script session.
+These variables are stored as long as workspace exists.
+You can work with workspace variables in scripts:
+To place a variable in a workspace, you do not need to declare it.
+```groovy
+foo = "bar"
+println foo // bar
+```
+Also, there is a second way to do this:
+Set variable as property of workspace
+```groovy
+workspace.baz = "qux"; set property of workspace
+workspace.setProperty("answer",42) // a similar effect
+println baz // qux
+println answer // 42
+println workspace.baz // qux
+println workspace.getProperty("answer") // 42
+```
+This way also allows you to set variables in another workspace.
+Remove variable:
+```groovy
+workspace.getBindings().getVariables().remove("foo")
+workspace.removeProperty("foo") // since v1.1.2
+```
+## Global variables
+Global variables available in all scripts, even in the different workspace environment.
+To set the value of a variable, you must set a property of the *global* object
+```groovy
+global.perfectLocation = world[100,80,200]
+me >> perfectLocation // teleport you to location world:100:80:200
+me >> global.perfectLocation // display this location
+```
+Workspace variables has a higher priority. Example:
+```groovy
+workspace.t = "In workspace"
+global.t = "In global"
+println t // in workspace
+println workspace.t // in workspace
+println global.t // in global
+```
 ## Register events
 Bukkit event registration system is not suitable for scripting.
 Workspace API allows you to register listeners anywhere and easy:
