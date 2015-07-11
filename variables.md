@@ -13,6 +13,10 @@ the global object (workspace service) that contains all workspaces and global va
 last execution result
 * **`caller`**  
 current caller object
-* **`args`**
+* **`args`**  
 list of arguments. Used in script files
+
 ## Workspace variables
+Workspace contains all variables defined by player or script file.
+This variables available only in this workspace.
+## Global variables
