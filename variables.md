@@ -18,7 +18,7 @@ current caller object
 
 ## Script Arguments
 * **`args`**  
-list of arguments. Used in script files
+list of arguments. Used in [script files](https://github.com/DPOH-VAR/VarScript/wiki/script-files)
 * other variables, defined by user when calling the script
 
 ## Workspace variables
