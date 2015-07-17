@@ -1,4 +1,4 @@
-# Setup environment
+# Setup IntelliJ IDEA
 1. Download and install **JDK**:  
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
   
