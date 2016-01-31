@@ -8,13 +8,16 @@ Path to local ivy.jar file.
 **`libraries`**  
 Directory from which dependings will be loaded
 
-**`classpath`**  
+**`sources.classes`**  
 Directory for your groovy classes
 
-**`scripts`**  
+**`sources.scripts`**  
 Directory for your groovy scripts
 
-**`autorun`**  
+**`sources.encoding`**  
+sources encoding. If empty, use system default
+
+**`sources.autorun`**  
 Directory for your groovy autorun scripts
 
 **`import`**  
