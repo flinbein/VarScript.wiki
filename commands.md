@@ -23,7 +23,7 @@ This command allows you to manage [workspaces](workspace)
 * `/ws`  
 show your current workspace 
 * `/ws list`  
-show all enabled workspaces
+show all workspaces and autorun files
 * `/ws set (name)`  
 change your workspace
 * `/ws create [name]`  
