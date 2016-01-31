@@ -24,3 +24,5 @@ When workspace are created:
 * by command `/workspace create <name>` or `/workspace reload <name>`.
 
 When workspace are created, it tries to find file plugins/VarScript/autorun/\<name\>.groovy. If file exists, it will be executed first.
+
+[API](workspace-API)
