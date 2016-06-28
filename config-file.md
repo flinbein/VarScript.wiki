@@ -1,4 +1,8 @@
 # Config file
+
+`plugins/varscript/config.yml`  
+All config options:
+
 **`ivy.download-url`**  
 URL to download main dependency ivy.jar on first start.
 
