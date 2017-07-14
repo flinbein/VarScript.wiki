@@ -1,4 +1,4 @@
-#git
+# git
 **ws git** can:
 * clone remote repo
 * checkout branch or commit
@@ -15,7 +15,7 @@
 * create local branches
 * commit and push
 
-##commands
+## commands
 all commands works in selected workspace folder (use `/ws set (name)` to change workspace)
 * `/ws git clone (url) [name]`  
 clone repository to new workspace folder  
